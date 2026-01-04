@@ -1,0 +1,134 @@
+# How to Run - Shadow Fox Projects
+
+Quick guide for running the web scraper and hangman game.
+
+---
+
+## Installation
+
+1. Install dependencies:
+```bash
+pip install -r requirements.txt
+```
+
+2. Run the program:
+```bash
+python shadow_fox_projects.py
+```
+
+---
+
+## Web Scraper
+
+Extract data from websites (titles, links, images, paragraphs).
+
+### Basic Usage:
+
+1. Select option 1 from main menu
+2. Choose how to load a site:
+   - Option 1: Enter any URL manually
+   - Option 2: Use one of the example sites
+3. Once loaded, extract data with option 3
+4. Or view everything at once with option 5
+
+### Example Sites:
+
+The program includes 6 working example sites:
+- Example.com - Simple test site
+- Python.org - Python official website
+- Wikipedia - Python programming article
+- Quotes to Scrape - Practice scraping site
+- Books to Scrape - Book catalog site
+- Flipkart - Shopping site
+
+### Example Workflow:
+
+```
+Main Menu -> 1 (Web Scraper)
+Options -> 2 (Use example site)
+Select -> 2 (Python.org)
+[Site loads]
+Options -> 5 (View all)
+[See all extracted data]
+```
+
+### Custom Tag Search:
+
+For advanced users, option 4 lets you search for specific HTML tags.
+Example: Search for all 'div' tags with class 'content'
+
+---
+
+## Hangman Game
+
+Classic word guessing game with three difficulty levels.
+
+### How to Play:
+
+1. Select option 2 from main menu
+2. Choose difficulty:
+   - Easy: 4-5 letter words (100 points)
+   - Medium: 6-8 letter words (200 points)
+   - Hard: 9-14 letter words (300 points)
+
+3. During game:
+   - Option 1: Guess a letter
+   - Option 2: Get a hint (max 3 hints)
+   - Option 3: Try to solve the whole word
+
+### Hints:
+
+You get 3 hints per game:
+- Hint 1: Word length
+- Hint 2: First letter
+- Hint 3: All vowels in the word
+
+### Scoring:
+
+Base points by difficulty - 10 points per mistake
+
+Example: Medium word (200 pts) with 3 mistakes = 170 points
+
+---
+
+## Tips
+
+### Web Scraper:
+- Some sites block scraping - use the example sites if you get errors
+- Results show counts and previews to keep output readable
+- Custom search is useful if you know HTML/CSS
+
+### Hangman:
+- Start by guessing common vowels: A, E, I, O, U
+- Then try common consonants: R, S, T, N, L
+- Use hints when stuck, but remember you only get 3
+- Hard mode gives most points but is challenging
+
+---
+
+## Troubleshooting
+
+**"Module not found" error:**
+```bash
+pip install -r requirements.txt
+```
+
+**Web scraper gets "403 Forbidden":**
+Some sites block automated access. Try the built-in example sites instead.
+
+**Can't see results:**
+Make sure to load a website first (option 1 or 2) before trying to extract data.
+
+---
+
+## Project Files
+
+- shadow_fox_projects.py - Start the program
+- main_menu.py - Menu system
+- web_scraper_tool.py - Scraping functionality
+- hangman_game.py - Game logic
+- requirements.txt - Required libraries
+
+---
+
+Ready to start: `python shadow_fox_projects.py`

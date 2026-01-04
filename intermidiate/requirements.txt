@@ -1,0 +1,10 @@
+# Shadow Fox Intermediate Tasks - Requirements
+# ============================================
+# Install these dependencies using:
+#   pip install -r requirements.txt
+
+# Web Scraper Tool dependencies
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+
+# No additional dependencies needed for Hangman Game
